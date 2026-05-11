@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>作品集 — William Zhao</title>
+  <meta name="description" content="William Zhao 古典写实油画作品全集">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">WILLIAM ZHAO</a>
+      <button class="nav-toggle" aria-label="菜单">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links">
+        <a href="index.html">首页</a>
+        <a href="gallery.html" class="active">作品集</a>
+        <a href="about.html">关于</a>
+        <a href="exhibition.html">展览</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Gallery -->
+  <section class="gallery-page">
+    <div class="container">
+      <h1 class="section-title">作品集</h1>
+      <p class="section-subtitle">Portfolio</p>
+
+      <div class="gallery-filters">
+        <button class="active" data-filter="all">全部</button>
+        <button data-filter="landscape">风景</button>
+        <button data-filter="portrait">人物</button>
+        <button data-filter="still-life">静物</button>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item" data-category="landscape" style="aspect-ratio:4/3">
+          <img src="images/painting-02.jpg" alt="暮色田野">
+          <div class="gallery-item-info">
+            <h3>暮色田野</h3>
+            <p>油画 · 80×60cm · 2024</p>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="landscape" style="aspect-ratio:3/4">
+          <img src="images/painting-03.jpg" alt="静谧湖畔">
+          <div class="gallery-item-info">
+            <h3>静谧湖畔</h3>
+            <p>油画 · 90×70cm · 2024</p>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="landscape" style="aspect-ratio:4/3">
+          <img src="images/painting-04.jpg" alt="光影之间">
+          <div class="gallery-item-info">
+            <h3>光影之间</h3>
+            <p>油画 · 100×80cm · 2023</p>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="portrait" style="aspect-ratio:3/4">
+          <img src="images/painting-05.jpg" alt="沉思">
+          <div class="gallery-item-info">
+            <h3>沉思</h3>
+            <p>油画 · 60×80cm · 2024</p>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="landscape" style="aspect-ratio:4/3">
+          <img src="images/painting-06.jpg" alt="冬日暖阳">
+          <div class="gallery-item-info">
+            <h3>冬日暖阳</h3>
+            <p>油画 · 70×50cm · 2023</p>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="landscape" style="aspect-ratio:3/4">
+          <img src="images/painting-07.jpg" alt="山间晨雾">
+          <div class="gallery-item-info">
+            <h3>山间晨雾</h3>
+            <p>油画 · 80×60cm · 2023</p>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="still-life" style="aspect-ratio:4/3">
+          <img src="images/painting-08.jpg" alt="旧时光">
+          <div class="gallery-item-info">
+            <h3>旧时光</h3>
+            <p>油画 · 60×50cm · 2022</p>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="still-life" style="aspect-ratio:3/4">
+          <img src="images/painting-09.jpg" alt="花语">
+          <div class="gallery-item-info">
+            <h3>花语</h3>
+            <p>油画 · 50×60cm · 2022</p>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="landscape" style="aspect-ratio:4/3">
+          <img src="images/painting-10.jpg" alt="远山">
+          <div class="gallery-item-info">
+            <h3>远山</h3>
+            <p>油画 · 90×60cm · 2022</p>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="portrait" style="aspect-ratio:3/4">
+          <img src="images/painting-11.jpg" alt="时光">
+          <div class="gallery-item-info">
+            <h3>时光</h3>
+            <p>油画 · 65×85cm · 2021</p>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="landscape" style="aspect-ratio:4/3">
+          <img src="images/painting-12.jpg" alt="雨后">
+          <div class="gallery-item-info">
+            <h3>雨后</h3>
+            <p>油画 · 80×60cm · 2021</p>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="still-life" style="aspect-ratio:3/4">
+          <img src="images/painting-01.jpg" alt="静物">
+          <div class="gallery-item-info">
+            <h3>静物</h3>
+            <p>油画 · 50×60cm · 2021</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close">&times;</button>
+    <button class="lightbox-prev">&#8249;</button>
+    <div class="lightbox-content">
+      <img src="" alt="">
+      <div class="lightbox-info"></div>
+    </div>
+    <button class="lightbox-next">&#8250;</button>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-social">
+      <a href="#">Instagram</a>
+      <a href="#">微信</a>
+      <a href="#">小红书</a>
+    </div>
+    <p>&copy; 2026 William Zhao. All rights reserved.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
